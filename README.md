@@ -26,6 +26,7 @@ Atualmente estudo e desenvolvo automações com o ecossistema Microsoft 365, con
 
 ## Formação
 
+- Tecnólogo em Análise e Desenvolvimento de Sistemas — Universidade Estácio de Sá (concluído em 2023)
 - Bacharelado em Engenharia de Software — UniFatecie Centro Universitário (2ª graduação, em andamento)
 - Estudos contínuos em Python, desenvolvimento de software e inteligência artificial
 
