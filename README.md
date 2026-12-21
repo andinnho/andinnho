@@ -19,8 +19,10 @@ Atualmente estudo e desenvolvo automações com o ecossistema Microsoft 365, con
 
 ## Projetos em destaque
 
-- **InfoNews** — agregador de notícias em tempo real com portais de tecnologia do Brasil, política, economia, mundo, previsão do tempo e cotações de câmbio.
-- **Script** — fork do RedNotebook voltado para ambientes corporativos, especialmente equipes de NOC, Service Desk e Operações de Telecom.
+- **[central-automacoes-python](https://github.com/andinnho/central-automacoes-python)** — projeto de estudo em Python que gera relatório operacional a partir de CSV de chamados, com CLI e testes automatizados.
+- **[estudos-automacao-microsoft-365](https://github.com/andinnho/estudos-automacao-microsoft-365)** — estudos de automação corporativa com Power Automate, Power Apps, SharePoint e Teams.
+- **[infonews](https://github.com/andinnho/infonews)** — agregador de notícias em tempo real com portais de tecnologia do Brasil, política, economia, mundo, previsão do tempo e cotações de câmbio.
+- **[script-noc-telecom](https://github.com/andinnho/script-noc-telecom)** — fork do RedNotebook voltado para ambientes corporativos, especialmente equipes de NOC, Service Desk e Operações de Telecom.
 
 ## Formação
 
